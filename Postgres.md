@@ -42,7 +42,7 @@ source ~/.bash_profile
 [Railsでpostgresをセットアップするまでの参考記事](https://qiita.com/longtime1116/items/9045717ff8607bed07fe)
 
 
-# 3, 開発環境のDB作成
+# 開発環境のDB作成
 
 ## postgresの設定からマイグレーションまで。
 ```
